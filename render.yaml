@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: air-quality-monitor
+    env: python
+    buildCommand: ""
+    startCommand: python air_quality.py
+    envVars:
+      - key: PORT
+        value: 8000
